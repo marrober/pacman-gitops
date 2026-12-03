@@ -12,4 +12,4 @@ resources:
 
 images:
 - name: quay.io/marrober/pacman
-  newTag: 2cd3711
+  newTag: b0e93d5
